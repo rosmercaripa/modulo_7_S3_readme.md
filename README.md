@@ -41,9 +41,9 @@ jmeter -n -t "C:\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin\my_scripts\BLAZEDEM
 - Rendimiento (referencia): p95 de “4. Completar Compra” < 2.5 s; Error % ≤ 1%; Throughput estable.
 
 ## Interpretación de resultados
-Funcionalidad: Assertions y requests pasaron (0% errores).
-Performance: Todos los pasos están muy por debajo del SLA (p95 < 2.5s).
-Estabilidad: Desviación estándar baja excepto en Home, pero dentro de límites.
+- Funcionalidad: Assertions y requests pasaron (0% errores).
+- Performance: Todos los pasos están muy por debajo del SLA (p95 < 2.5s).
+- Estabilidad: Desviación estándar baja excepto en Home, pero dentro de límites.
 
 
 
